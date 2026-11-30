@@ -2,96 +2,149 @@
 <!DOCTYPE html>
 <html lang="am">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>ከስክሪን ወደ ሕይወት</title>
-  <style>
-    * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      font-family: Arial, sans-serif;
-      background: #f4f8ff;
-      color: #18304f;
-      text-align: center;
-    }
-    .logo {
-      padding: 20px;
-      background: white;
-    }
-    .logo img {
-      width: 180px;
-      max-width: 90%;
-      height: auto;
-    }
-    header {
-      background: #123c78;
-      color: white;
-      padding: 25px 15px;
-    }
-    .hero {
-      padding: 55px 18px;
-      background: linear-gradient(135deg,#123c78,#2877c7);
-      color: white;
-    }
-    .hero h2 { font-size: 30px; }
-    .hero p { line-height: 1.8; }
-    .cards {
-      display: grid;
-      grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
-      gap: 18px;
-      padding: 25px;
-    }
-    .card {
-      background: white;
-      padding: 25px;
-      border-radius: 14px;
-      box-shadow: 0 3px 12px #0001;
-    }
-    footer {
-      background: #123c78;
-      color: white;
-      padding: 20px;
-    }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FROM SCREEN TO LIFE — ETHIOPIA</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;background:#f4f8ff;color:#18304f;text-align:center}
+header,footer{background:#123c78;color:white;padding:22px}
+.logo{background:white;padding:15px}
+.logo img{width:150px;max-width:90%}
+nav{padding:15px;background:#e4edfa}
+button{background:#1765ad;color:white;border:0;padding:11px 16px;border-radius:8px;margin:5px;cursor:pointer}
+button:hover{background:#0c376c}
+.hero{padding:45px 15px;background:linear-gradient(135deg,#123c78,#2877c7);color:white}
+section{padding:25px 15px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:15px;max-width:1100px;margin:auto}
+.card{background:white;padding:22px;border-radius:14px;box-shadow:0 3px 12px #0001}
+input,select{width:90%;max-width:400px;padding:12px;margin:8px;border:1px solid #bbb;border-radius:7px}
+.progress{background:#ddd;border-radius:20px;height:16px;margin:15px}
+#bar{height:16px;width:0;background:#16834b;border-radius:20px}
+.small{font-size:14px;color:#52677f}
+</style>
 </head>
 <body>
 
-  <div class="logo">
-    <img src="logo.png" alt="From Screen to Life Ethiopia">
-  </div>
+<div class="logo">
+<img src="logo.png" alt="From Screen to Life Ethiopia">
+</div>
 
-  <header>
-    <h1>ከስክሪን ወደ ሕይወት</h1>
-    <p>FROM SCREEN TO LIFE — ETHIOPIA</p>
-  </header>
+<header>
+<h1>ከስክሪን ወደ ሕይወት</h1>
+<p>FROM SCREEN TO LIFE — ETHIOPIA</p>
+</header>
 
-  <section class="hero">
-    <h2>ጊዜህን ተቆጣጠር፤ ሕይወትህን አሳድግ!</h2>
-    <p>ከስክሪን ሱስ ወደ ትምህርት፣ መንፈሳዊ እድገትና ጠቃሚ ሕይወት እንሸጋገር።</p>
-  </section>
+<nav>
+<button onclick="changeLanguage('am')">አማርኛ</button>
+<button onclick="changeLanguage('om')">Afaan Oromo</button>
+<button onclick="changeLanguage('en')">English</button>
+</nav>
 
-  <section class="cards">
-    <div class="card">
-      <h2>⏰ ጊዜ አስተዳደር</h2>
-      <p>የስክሪን ጊዜህን ተቆጣጠር።</p>
-    </div>
-    <div class="card">
-      <h2>📖 መንፈሳዊ እድገት</h2>
-      <p>ቃሉን አንብብ፣ ጸልይ፣ በእምነት እደግ።</p>
-    </div>
-    <div class="card">
-      <h2>🎓 ትምህርትና ክህሎት</h2>
-      <p>ጊዜህን ለእውቀትና ለአዳዲስ ክህሎቶች ተጠቀም።</p>
-    </div>
-    <div class="card">
-      <h2>🤝 ማህበረሰብ</h2>
-      <p>እርስ በርስ እንደጋገፍ።</p>
-    </div>
-  </section>
+<div class="hero">
+<h2 data-am="ጊዜህን ተቆጣጠር፤ ሕይወትህን አሳድግ!" data-om="Yeroo kee to'adhu; jireenya kee guddifadhu!" data-en="Control your time; grow your life!">ጊዜህን ተቆጣጠር፤ ሕይወትህን አሳድግ!</h2>
+<p data-am="ከስክሪን ሱስ ወደ ትምህርት፣ መንፈሳዊ እድገትና ጠቃሚ ሕይወት እንሸጋገር።" data-om="Gara barnootaa, guddina hafuuraa fi jireenya gaarii haa ceenu." data-en="Move from screen addiction toward learning, spiritual growth and a meaningful life.">ከስክሪን ሱስ ወደ ትምህርት፣ መንፈሳዊ እድገትና ጠቃሚ ሕይወት እንሸጋገር።</p>
+</div>
 
-  <footer>
-    <p>© 2026 FROM SCREEN TO LIFE — ETHIOPIA</p>
-  </footer>
+<section>
+<h2>🌟 የፕሮጀክቱ ዓላማ</h2>
+<div class="cards">
+<div class="card"><h3>⏰ ጊዜ አስተዳደር</h3><p>የስክሪን ጊዜህን ተቆጣጠር።</p></div>
+<div class="card"><h3>📖 መንፈሳዊ እድገት</h3><p>ቃሉን አንብብ፣ ጸልይ፣ በእምነት እደግ።</p></div>
+<div class="card"><h3>🎓 ትምህርትና ክህሎት</h3><p>አዳዲስ እውቀቶችን ተማር።</p></div>
+<div class="card"><h3>🤝 ማህበረሰብ</h3><p>እርስ በርስ እንደጋገፍ።</p></div>
+</div>
+</section>
+
+<section>
+<h2>⏰ የስክሪን ጊዜ መቆጣጠሪያ</h2>
+<div class="card">
+<p>ዛሬ በስክሪን ያሳለፍከውን ጊዜ በሰዓት አስገባ።</p>
+<input type="number" id="screenTime" min="0" max="24" step="0.5" placeholder="ለምሳሌ 3">
+<p>የዕለት ግብህ (ሰዓት)</p>
+<input type="number" id="goal" min="0.5" max="24" step="0.5" value="2">
+<button onclick="saveTime()">ጊዜዬን መዝግብ</button>
+<h3 id="timeResult">ውጤትህ እዚህ ይታያል</h3>
+<div class="progress"><div id="bar"></div></div>
+<p class="small">ማስታወሻ፦ ጊዜውን በእጅህ ታስገባለህ፤ ይህ ድረ-ገጽ የስልክህን አጠቃቀም በራሱ አይከታተልም።</p>
+</div>
+</section>
+
+<section>
+<h2>🎓 የዕለት የትምህርት እቅድ</h2>
+<div class="card">
+<label><input type="checkbox"> 30 ደቂቃ አዲስ ነገር መማር</label><br>
+<label><input type="checkbox"> 30 ደቂቃ መጽሐፍ ማንበብ</label><br>
+<label><input type="checkbox"> 30 ደቂቃ የኮምፒውተር ክህሎት</label><br>
+<label><input type="checkbox"> 30 ደቂቃ ተግባራዊ ልምምድ</label>
+</div>
+</section>
+
+<section>
+<h2>📖 መንፈሳዊ እድገት</h2>
+<div class="card">
+<h3>የዛሬ የመጽሐፍ ቅዱስ ንባብ</h3>
+<p>መዝሙር 119፥105</p>
+<blockquote>“ቃልህ ለእግሬ መብራት፥ ለመንገዴም ብርሃን ነው።”</blockquote>
+<label><input type="checkbox"> ዛሬ መጽሐፍ ቅዱስ አንብቤያለሁ</label><br>
+<label><input type="checkbox"> ጸልያለሁ</label><br>
+<label><input type="checkbox"> ለሌላ ሰው ጥቅም ያለው ነገር አድርጌያለሁ</label>
+</div>
+</section>
+
+<section>
+<h2>🤝 የአባላት መመዝገቢያ</h2>
+<div class="card">
+<form onsubmit="registerMember(event)">
+<input type="text" id="name" placeholder="ሙሉ ስም" required><br>
+<input type="email" id="email" placeholder="ኢሜይል" required><br>
+<select id="language">
+<option value="Amharic">አማርኛ</option>
+<option value="Afaan Oromo">Afaan Oromo</option>
+<option value="English">English</option>
+</select><br>
+<button type="submit">ተመዝገብ</button>
+</form>
+<p id="registerResult"></p>
+<p class="small">ይህ የሙከራ መመዝገቢያ ነው። መረጃው ወደ ኦንላይን ሰርቨር አይላክም።</p>
+</div>
+</section>
+
+<footer>
+<p>© 2026 FROM SCREEN TO LIFE — ETHIOPIA</p>
+<p>ጊዜህን ተቆጣጠር፤ ሕይወትህን አሳድግ!</p>
+</footer>
+
+<script>
+function changeLanguage(lang){
+document.querySelectorAll('[data-am]').forEach(el=>{
+el.textContent=el.getAttribute('data-'+lang);
+});
+document.documentElement.lang=lang;
+}
+
+function saveTime(){
+let time=Number(document.getElementById('screenTime').value);
+let goal=Number(document.getElementById('goal').value);
+if(document.getElementById('screenTime').value==='' || time<0 || time>24 || goal<=0 || goal>24){
+alert('እባክህ ትክክለኛ የሰዓት ቁጥር አስገባ።');
+return;
+}
+localStorage.setItem('screenTime',time);
+localStorage.setItem('screenGoal',goal);
+document.getElementById('timeResult').textContent=
+'ዛሬ '+time+' ሰዓት ተጠቅመሃል። ግብህ '+goal+' ሰዓት ነው።';
+document.getElementById('bar').style.width=Math.min(time/goal*100,100)+'%';
+}
+
+function registerMember(event){
+event.preventDefault();
+let name=document.getElementById('name').value;
+localStorage.setItem('memberName',name);
+document.getElementById('registerResult').textContent=
+'እናመሰግናለን '+name+'! የሙከራ ምዝገባህ በዚህ መሣሪያ ላይ ተቀምጧል።';
+}
+</script>
 
 </body>
 </html>
